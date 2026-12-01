@@ -101,6 +101,16 @@
   .fl .ico { display: inline-flex; padding: 3px; } .fl .ico svg { width: 18px; height: 18px; display: block; }
   .fl .sep { width: 1px; height: 14px; background: #3A3E46; }
   @media (min-width: 641px) { .fr .copy::before { content: ""; display: inline-block; width: 1px; height: 14px; background: #3A3E46; margin-right: 22px; vertical-align: -2px; } }
+  /* light mode: follows the phone / computer setting; the checkered strip stays black */
+  @media (prefers-color-scheme: light) {
+    :root { --ink: #fff; --muted: #555A63; color-scheme: light; }
+    body { color: #111; }
+    .copy { color: #555A63; }
+    .fl a { color: #555A63; }
+    .fl a:hover, .fl a:focus-visible { color: #111; }
+    .fl a:focus-visible { outline-color: #111; }
+    .fl .sep, .fr .copy::before { background: #C4C8CE; }
+  }
 </style>
 </head>
 <body>
