@@ -4,12 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pit Box B.E.T.S.</title>
-<meta name="description" content="Pit Box B.E.T.S. (Benchmark Efficiency Tracking System), independent NASCAR analytics.">
+<meta name="description" content="Independent NASCAR race projections, results, title odds and news for Cup, O&#x27;Reilly and Trucks.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pit Box B.E.T.S.">
+<meta property="og:title" content="Pit Box B.E.T.S.">
+<meta property="og:description" content="Independent NASCAR race projections, results, title odds and news for Cup, O&#x27;Reilly and Trucks.">
+<meta property="og:url" content="https://pitboxbets.com/">
+<meta property="og:image" content="https://pitboxbets.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pit Box B.E.T.S. logo with the words Race Projections, Results, Title Odds and News for Cup, O'Reilly and Trucks, pitboxbets.com">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@pitboxbets">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/teko-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* Teko, served from this site (SIL Open Font License, fonts/OFL.txt) so no outside font service sees visitors */
+  @font-face { font-family: 'Teko'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/teko-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family: 'Teko'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/teko-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: 'Teko'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/teko-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family: 'Teko'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/teko-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: 'Teko'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/teko-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family: 'Teko'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/teko-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+  @font-face { font-family: 'Teko'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/teko-latin-ext-700-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+  @font-face { font-family: 'Teko'; font-style: normal; font-weight: 700; font-display: swap; src: url(fonts/teko-latin-700-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+</style>
 <style>
   :root { --gold: #FFD659; --ink: #000000; --muted: #A9AEB6; }
   * { box-sizing: border-box; margin: 0; }
@@ -69,6 +89,18 @@
   .flag .wide { display: none; }
   @media (min-width: 1081px) { .flag .wide { display: inline; } }
   .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: 0; }
+  /* footer links: socials + pages */
+  /* one footer row on wider screens: icons · About Terms Privacy Contact · copyright; two rows on phones */
+  .fr { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 22px; padding: 0 16px 12px; }
+  .fr .copy { padding: 0 !important; font-size: 13px !important; line-height: 1; }
+  .fl { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; }
+  .fl a { color: #A9AEB6; text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; line-height: 1; padding: 6px 2px 3px; }
+  @media (max-width: 640px) { .fr { flex-direction: column; gap: 4px; } }
+  .fl a:hover, .fl a:focus-visible { color: #FFD659; }
+  .fl a:focus-visible { outline: 2px solid #FFD659; outline-offset: 2px; }
+  .fl .ico { display: inline-flex; padding: 3px; } .fl .ico svg { width: 18px; height: 18px; display: block; }
+  .fl .sep { width: 1px; height: 14px; background: #3A3E46; }
+  @media (min-width: 641px) { .fr .copy::before { content: ""; display: inline-block; width: 1px; height: 14px; background: #3A3E46; margin-right: 22px; vertical-align: -2px; } }
 </style>
 </head>
 <body>
@@ -78,7 +110,18 @@
     <p class="tag">COMING 2027</p>
   </main>
   <footer>
-  <p class="copy">COPYRIGHT © 2026 PIT BOX B.E.T.S.</p>
+  <div class="fr">
+  <nav class="fl" aria-label="Pit Box B.E.T.S. links">
+    <a class="ico" href="https://www.instagram.com/pitboxbets/" target="_blank" rel="noopener" aria-label="PBB on Instagram (opens a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.3" fill="currentColor"/></svg></a>
+    <a class="ico" href="https://x.com/pitboxbets" target="_blank" rel="noopener" aria-label="PBB on X (opens a new tab)"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.8 3h3.1l-6.8 7.8L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8zm-1.1 16.2h1.7L7.4 4.7H5.6z"/></svg></a>
+    <span class="sep" aria-hidden="true"></span>
+    <a href="about.html">About</a>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="mailto:contact@pitboxbets.com">Contact</a>
+  </nav>
+  <p class="copy">COPYRIGHT © 2026 PIT BOX B.E.T.S.™</p>
+  </div>
   <div class="flag">
   <p class="vh">Independent fan analysis · Not affiliated with or endorsed by NASCAR · @pitboxbets on Instagram</p>
     <svg viewBox="0 0 140 60" aria-hidden="true">
