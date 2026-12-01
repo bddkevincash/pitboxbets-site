@@ -47,7 +47,7 @@
     font-weight: 500;
     letter-spacing: 0.1em;
     line-height: 1;
-    color: #6b7078;
+    color: #8E939C;
   }
   /* footer: the slide strip (launch / Around the Garage posts), drawn in slide units
      (1080 x 60) and scaled with the screen like the post, full size from 1080px up */
@@ -68,15 +68,19 @@
   .flag .right { margin-left: calc(var(--h) * -20 / 60); }
   .flag .wide { display: none; }
   @media (min-width: 1081px) { .flag .wide { display: inline; } }
+  .vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; margin: 0; }
 </style>
 </head>
 <body>
   <main>
+    <h1 class="vh">Pit Box B.E.T.S. – coming 2027</h1>
     <img class="logo" src="logo.png" alt="Pit Box B.E.T.S. – Benchmark Efficiency Tracking System" width="440" height="440">
     <p class="tag">COMING 2027</p>
   </main>
-  <p class="copy">© 2026 PIT BOX B.E.T.S.</p>
-  <footer class="flag" aria-label="Independent fan analysis · Not affiliated with or endorsed by NASCAR · @pitboxbets">
+  <footer>
+  <p class="copy">COPYRIGHT © 2026 PIT BOX B.E.T.S.</p>
+  <div class="flag">
+  <p class="vh">Independent fan analysis · Not affiliated with or endorsed by NASCAR · @pitboxbets on Instagram</p>
     <svg viewBox="0 0 140 60" aria-hidden="true">
       <defs><pattern id="chkL" width="28" height="28" patternUnits="userSpaceOnUse" y="4"><rect width="14" height="14" fill="#fff"/><rect x="14" y="14" width="14" height="14" fill="#fff"/></pattern></defs>
       <rect width="140" height="60" fill="#000"/>
@@ -97,6 +101,7 @@
       <polygon points="849.1,4 1080,4 1080,60 829.1,60" fill="#000"/>
       <text x="863.1" y="35.5" dominant-baseline="central" font-family="Teko, 'Arial Narrow', sans-serif" font-size="34" font-weight="600" letter-spacing="2.04" fill="#fff">@pitboxbets</text>
     </svg>
+  </div>
   </footer>
 </body>
 </html>
