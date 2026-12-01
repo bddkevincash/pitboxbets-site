@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pit Box B.E.T.S.</title>
-<meta name="description" content="Pit Box B.E.T.S. (Benchmark Efficiency Tracking System), independent motorsports analytics for NASCAR, F1 and INDYCAR.">
+<meta name="description" content="Pit Box B.E.T.S. (Benchmark Efficiency Tracking System), independent NASCAR analytics.">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root { --gold: #FFD659; --ink: #111316; --muted: #A9AEB6; }
+  :root { --gold: #FFD659; --ink: #000000; --muted: #A9AEB6; }
   * { box-sizing: border-box; margin: 0; }
   body {
     background: var(--ink);
@@ -20,6 +20,7 @@
     display: flex;
     flex-direction: column;
     min-height: 100vh;
+    min-height: 100svh;
   }
   main {
     flex: 1;
@@ -27,11 +28,11 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 30px;
-    padding: 48px 24px;
+    gap: 22px;
+    padding: 40px 24px 36px;
     text-align: center;
   }
-  .logo { width: min(440px, 82vw); height: auto; }
+  .logo { width: min(360px, 72vw); height: auto; }
   .tag {
     font-size: 26px;
     font-weight: 500;
@@ -61,7 +62,7 @@
     <img class="logo" src="logo.png" alt="Pit Box B.E.T.S. – Benchmark Efficiency Tracking System" width="440" height="440">
     <p class="tag">COMING 2027</p>
   </main>
-  <footer>INDEPENDENT FAN ANALYSIS · NOT AFFILIATED WITH OR ENDORSED BY NASCAR, FORMULA 1 OR INDYCAR</footer>
+  <footer>INDEPENDENT FAN ANALYSIS · NOT AFFILIATED WITH OR ENDORSED BY NASCAR</footer>
   <div class="flag" aria-hidden="true"></div>
 </body>
 </html>
