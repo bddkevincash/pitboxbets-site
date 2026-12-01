@@ -96,6 +96,8 @@
   .fl { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; }
   .fl a { color: #A9AEB6; text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; line-height: 1; padding: 6px 2px 3px; }
   @media (max-width: 640px) { .fr { flex-direction: column; gap: 4px; } }
+  @media (max-width: 440px) { .fl { gap: 4px 9px; } .fl a { letter-spacing: .07em; } .fl .ico { padding: 3px 1px; } }   /* keep icons + 5 links on one line on phones */
+  @media (max-width: 380px) { .fl { gap: 4px 7px; } .fl a { font-size: 12px; letter-spacing: .04em; } .fl .ico svg { width: 16px; height: 16px; } }
   .fl a:hover, .fl a:focus-visible { color: #FFD659; }
   .fl a:focus-visible { outline: 2px solid #FFD659; outline-offset: 2px; }
   .fl .ico { display: inline-flex; padding: 3px; } .fl .ico svg { width: 18px; height: 18px; display: block; }
@@ -165,6 +167,7 @@
     <ul>
       <li><strong>GitHub Pages</strong> hosts the site.</li>
       <li><strong>Cloudflare</strong> handles the domain, protects the site and forwards email to us.</li>
+      <li><strong>Ko-fi and Stripe</strong> handle tips, if you choose to leave one. We never see your card details. Ko-fi passes on the details you give it, such as your name, email and any message, and we use them only to thank or answer you.</li>
     </ul>
     <p>Some of these companies may process information outside Canada, including in the United States.</p>
 
@@ -188,6 +191,7 @@
     <a href="terms.html">Terms</a>
     <a href="privacy.html">Privacy</a>
     <a href="mailto:contact@pitboxbets.com">Contact</a>
+    <a href="https://ko-fi.com/pitboxbets" target="_blank" rel="noopener">Buy Us a Coffee<span class="vh"> on Ko-fi (opens a new tab)</span></a>
   </nav>
   <p class="copy">COPYRIGHT © 2026 PIT BOX B.E.T.S.™</p>
   </div>

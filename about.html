@@ -96,6 +96,8 @@
   .fl { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 14px; }
   .fl a { color: #A9AEB6; text-decoration: none; font-weight: 600; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; line-height: 1; padding: 6px 2px 3px; }
   @media (max-width: 640px) { .fr { flex-direction: column; gap: 4px; } }
+  @media (max-width: 440px) { .fl { gap: 4px 9px; } .fl a { letter-spacing: .07em; } .fl .ico { padding: 3px 1px; } }   /* keep icons + 5 links on one line on phones */
+  @media (max-width: 380px) { .fl { gap: 4px 7px; } .fl a { font-size: 12px; letter-spacing: .04em; } .fl .ico svg { width: 16px; height: 16px; } }
   .fl a:hover, .fl a:focus-visible { color: #FFD659; }
   .fl a:focus-visible { outline: 2px solid #FFD659; outline-offset: 2px; }
   .fl .ico { display: inline-flex; padding: 3px; } .fl .ico svg { width: 18px; height: 18px; display: block; }
@@ -173,6 +175,7 @@
     <p><strong>Is PBB connected to NASCAR or a sportsbook?</strong><br>No. PBB is independent fan analysis and isn't affiliated with or endorsed by NASCAR, any team or any sportsbook.</p>
     <p><strong>Where else can I follow PBB?</strong><br>On <a href="https://www.instagram.com/pitboxbets/" target="_blank" rel="noopener">Instagram</a> and <a href="https://x.com/pitboxbets" target="_blank" rel="noopener">X</a> at @pitboxbets: race projections, results, the title race, and Around the Garage, the Saturday news roundup.</p>
     <p><strong>Can I share PBB's numbers?</strong><br>Yes, please. Share links freely, and if you quote the numbers, credit PBB with a link to pitboxbets.com.</p>
+    <p><strong>Is there a way to chip in?</strong><br>PBB is free to use. If you'd like to help cover the running costs, you can leave a tip on <a href="https://ko-fi.com/pitboxbets" target="_blank" rel="noopener">Ko-fi<span class="vh"> (opens a new tab)</span></a>. It's completely optional and doesn't unlock anything extra.</p>
     <p><strong>How do I get in touch?</strong><br>Email <a href="mailto:contact@pitboxbets.com">contact@pitboxbets.com</a>.</p>
 
   </main>
@@ -186,6 +189,7 @@
     <a href="terms.html">Terms</a>
     <a href="privacy.html">Privacy</a>
     <a href="mailto:contact@pitboxbets.com">Contact</a>
+    <a href="https://ko-fi.com/pitboxbets" target="_blank" rel="noopener">Buy Us a Coffee<span class="vh"> on Ko-fi (opens a new tab)</span></a>
   </nav>
   <p class="copy">COPYRIGHT © 2026 PIT BOX B.E.T.S.™</p>
   </div>
