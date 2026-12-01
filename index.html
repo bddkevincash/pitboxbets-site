@@ -40,21 +40,25 @@
     line-height: 1;
     color: var(--muted);
   }
-  footer {
-    padding: 0 24px 16px;
-    text-align: center;
-    font-size: 15px;
-    font-weight: 500;
-    letter-spacing: 0.07em;
-    color: #6b7078;
-  }
+  /* footer: the slide strip (launch / Around the Garage posts), drawn in slide units
+     (1080 x 60) and scaled with the screen like the post, full size from 1080px up */
   .flag {
-    height: 24px;
-    background:
-      linear-gradient(105deg, transparent 0 1%, var(--gold) 1% 3.5%, transparent 3.5% 4.5%, var(--gold) 4.5% 7%, transparent 7%),
-      repeating-conic-gradient(#fff 0 25%, #000 0 50%) 0 0 / 24px 24px;
-    border-top: 3px solid var(--gold);
+    --h: min(60px, 5.5556vw);
+    display: flex;
+    height: var(--h);
+    background: #000;
   }
+  .flag svg { display: block; height: 100%; width: auto; flex: none; }
+  .flag .mid {
+    flex: 1;
+    min-width: 0;
+    background:
+      linear-gradient(#FFD659, #FFD659) top / 100% calc(var(--h) * 4 / 60) no-repeat,
+      repeating-conic-gradient(#fff 0 25%, #000 0 50%) right 0 top calc(var(--h) * 4 / 60) / calc(var(--h) * 28 / 60) calc(var(--h) * 28 / 60);
+  }
+  .flag .right { margin-left: calc(var(--h) * -20 / 60); }
+  .flag .wide { display: none; }
+  @media (min-width: 1081px) { .flag .wide { display: inline; } }
 </style>
 </head>
 <body>
@@ -62,7 +66,27 @@
     <img class="logo" src="logo.png" alt="Pit Box B.E.T.S. – Benchmark Efficiency Tracking System" width="440" height="440">
     <p class="tag">COMING 2027</p>
   </main>
-  <footer>INDEPENDENT FAN ANALYSIS · NOT AFFILIATED WITH OR ENDORSED BY NASCAR</footer>
-  <div class="flag" aria-hidden="true"></div>
+  <footer class="flag" aria-label="Independent fan analysis · Not affiliated with or endorsed by NASCAR · @pitboxbets">
+    <svg viewBox="0 0 140 60" aria-hidden="true">
+      <defs><pattern id="chkL" width="28" height="28" patternUnits="userSpaceOnUse" y="4"><rect width="14" height="14" fill="#fff"/><rect x="14" y="14" width="14" height="14" fill="#fff"/></pattern></defs>
+      <rect width="140" height="60" fill="#000"/>
+      <polygon points="20,4 38,4 18,60 0,60" fill="#FFD659" opacity="0.4"/>
+      <polygon points="52,4 72,4 52,60 32,60" fill="#FFD659" opacity="0.7"/>
+      <polygon points="86,4 108,4 88,60 66,60" fill="#FFD659"/>
+      <polygon points="140,4 140,60 120,60" fill="url(#chkL)"/>
+      <rect width="140" height="4" fill="#FFD659"/>
+    </svg>
+    <div class="mid" aria-hidden="true"></div>
+    <svg class="right" viewBox="120 0 960 60" aria-hidden="true">
+      <defs><pattern id="chkR" width="28" height="28" patternUnits="userSpaceOnUse" y="4"><rect width="14" height="14" fill="#fff"/><rect x="14" y="14" width="14" height="14" fill="#fff"/></pattern></defs>
+      <polygon points="140,4 1080,4 1080,60 120,60" fill="url(#chkR)"/>
+      <rect class="wide" x="120" y="4" width="40" height="56" fill="url(#chkR)"/>
+      <rect x="120" width="960" height="4" fill="#FFD659"/>
+      <rect x="188.3" y="20" width="613.3" height="23" fill="#000"/>
+      <text x="495" y="33.5" text-anchor="middle" dominant-baseline="central" font-family="Teko, 'Arial Narrow', sans-serif" font-size="19" font-weight="600" letter-spacing="1.33" fill="#fff">INDEPENDENT FAN ANALYSIS · NOT AFFILIATED WITH OR ENDORSED BY NASCAR</text>
+      <polygon points="849.1,4 1080,4 1080,60 829.1,60" fill="#000"/>
+      <text x="863.1" y="35.5" dominant-baseline="central" font-family="Teko, 'Arial Narrow', sans-serif" font-size="34" font-weight="600" letter-spacing="2.04" fill="#fff">@pitboxbets</text>
+    </svg>
+  </footer>
 </body>
 </html>
